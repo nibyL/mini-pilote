@@ -42,3 +42,31 @@ Les développeurs concernés doivent examiner les modifications, décider ensemb
 ## 5. Objectif
 
 Maintenir un code partagé cohérent, synchronisé et compréhensible par les trois membres du groupe.
+
+## 6. Convention des messages de commit
+
+Les messages de commit doivent être rédigés en anglais et respecter la convention Conventional Commits.
+
+Format :
+
+```text
+type: short description
+```
+
+Types utilisés :
+
+- `feat` : ajout d'une fonctionnalité.
+- `fix` : correction d'une erreur.
+- `docs` : modification de la documentation.
+- `test` : ajout ou modification de tests.
+- `refactor` : réorganisation du code sans modification du comportement.
+- `chore` : maintenance et tâches techniques.
+
+Exemples :
+
+```text
+docs: add project documentation
+feat: implement task management
+fix: correct task validation
+test: add project service tests
+```
